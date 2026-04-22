@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Cognitive Architect - Career Explorer</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface": "#131b2e",
+                        "surface-variant": "#dae2fd",
+                        "secondary-fixed": "#d5e3fc",
+                        "primary": "#24389c",
+                        "secondary-container": "#d5e3fc",
+                        "surface-container-high": "#e2e7ff",
+                        "on-secondary-fixed-variant": "#3a485b",
+                        "surface-dim": "#d2d9f4",
+                        "surface-container": "#eaedff",
+                        "outline": "#757684",
+                        "primary-fixed": "#dee0ff",
+                        "on-tertiary-container": "#78e4d6",
+                        "on-error-container": "#93000a",
+                        "on-primary-fixed": "#00105c",
+                        "surface-container-highest": "#dae2fd",
+                        "surface": "#faf8ff",
+                        "error-container": "#ffdad6",
+                        "surface-tint": "#4355b9",
+                        "on-primary": "#ffffff",
+                        "surface-container-low": "#f2f3ff",
+                        "on-tertiary-fixed-variant": "#005049",
+                        "error": "#ba1a1a",
+                        "outline-variant": "#c5c5d4",
+                        "on-secondary-fixed": "#0d1c2e",
+                        "on-primary-container": "#cacfff",
+                        "tertiary-container": "#00665d",
+                        "background": "#faf8ff",
+                        "on-surface-variant": "#454652",
+                        "on-primary-fixed-variant": "#293ca0",
+                        "inverse-on-surface": "#eef0ff",
+                        "primary-fixed-dim": "#bac3ff",
+                        "inverse-primary": "#bac3ff",
+                        "surface-bright": "#faf8ff",
+                        "on-tertiary-fixed": "#00201d",
+                        "tertiary": "#004c45",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-container": "#57657a",
+                        "secondary-fixed-dim": "#b9c7df",
+                        "tertiary-fixed": "#89f5e7",
+                        "on-background": "#131b2e",
+                        "inverse-surface": "#283044",
+                        "on-error": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "primary-container": "#3f51b5",
+                        "secondary": "#515f74",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed-dim": "#6bd8cb"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Manrope', sans-serif; }
+        .canvas-connection {
+            background: linear-gradient(90deg, transparent, #24389c 50%, transparent);
+            height: 1px;
+            opacity: 0.15;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(16px);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen">
+<!-- TopAppBar -->
+<header class="w-full sticky top-0 z-50 bg-[#faf8ff]/80 backdrop-blur-xl shadow-[0_8px_32px_rgba(19,27,46,0.04)]">
+<div class="flex justify-between items-center px-8 py-4 w-full">
+<div class="text-2xl font-black text-[#131b2e] font-extrabold tracking-tighter dark:text-white">OsmosisLearn</div>
+<nav class="hidden md:flex items-center space-x-8 font-['Manrope'] font-bold text-sm tracking-tight">
+<a class="text-[#454652] font-medium hover:text-[#3f51b5] transition-colors duration-300" href="index.html">Dashboard</a>
+<a class="text-[#454652] font-medium hover:text-[#3f51b5] transition-colors duration-300" href="skills.html">Skills Analysis</a>
+<a class="text-[#24389c] font-extrabold border-b-2 border-[#24389c] pb-1" href="career.html">Career Explorer</a>
+</nav>
+<div class="flex items-center space-x-6">
+<div class="hidden md:flex items-center bg-surface-container-low px-4 py-2 rounded-full">
+<span class="material-symbols-outlined text-outline text-lg mr-2">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm w-48" placeholder="Explore paths..." type="text"/>
+</div>
+<div class="flex items-center space-x-4">
+<button class="material-symbols-outlined text-on-surface-variant scale-95 active:scale-90 transition-transform">notifications</button>
+<button class="material-symbols-outlined text-on-surface-variant scale-95 active:scale-90 transition-transform">settings</button>
+<div class="w-10 h-10 rounded-full overflow-hidden ring-2 ring-surface-variant">
+<img alt="Professional architect profile" class="w-full h-full object-cover" data-alt="Professional headshot of a female engineer with a friendly expression and modern office background" src="assets/images/image3.png"/>
+</div>
+</div>
+</div>
+</div>
+</header>
+<div class="flex">
+<!-- SideNavBar -->
+<aside class="h-screen w-64 fixed left-0 top-0 pt-24 bg-[#f2f3ff] z-40 hidden lg:block">
+<div class="flex flex-col h-full py-6 pr-4 font-['Inter'] font-medium text-sm">
+<div class="px-8 mb-8">
+<div class="flex items-center space-x-3">
+<div class="w-8 h-8 rounded-lg bg-primary-container flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">architecture</span>
+</div>
+<div>
+<p class="text-on-surface font-bold text-xs uppercase tracking-widest">Project Lead</p>
+<p class="text-on-surface-variant text-[10px]">Senior Engineer</p>
+</div>
+</div>
+</div>
+<div class="space-y-1">
+<a class="flex items-center px-8 py-3 text-[#454652] hover:bg-[#dae2fd]/50 hover:translate-x-1 transition-all" href="#">
+<span class="material-symbols-outlined mr-3">architecture</span> Milestones
+                    </a>
+<a class="flex items-center px-8 py-3 text-[#454652] hover:bg-[#dae2fd]/50 hover:translate-x-1 transition-all" href="#">
+<span class="material-symbols-outlined mr-3">account_tree</span> Skill Tree
+                    </a>
+<a class="flex items-center px-8 py-3 text-[#454652] hover:bg-[#dae2fd]/50 hover:translate-x-1 transition-all" href="#">
+<span class="material-symbols-outlined mr-3">verified</span> Certifications
+                    </a>
+<a class="flex items-center px-8 py-3 text-[#454652] hover:bg-[#dae2fd]/50 hover:translate-x-1 transition-all" href="#">
+<span class="material-symbols-outlined mr-3">psychology</span> Mentorship
+                    </a>
+<a class="flex items-center px-8 py-3 text-[#454652] hover:bg-[#dae2fd]/50 hover:translate-x-1 transition-all" href="#">
+<span class="material-symbols-outlined mr-3">layers</span> Blueprints
+                    </a>
+</div>
+<div class="mt-auto px-6 mb-8">
+<button class="w-full py-3 bg-gradient-to-br from-primary to-primary-container text-on-primary rounded-full font-bold shadow-lg shadow-primary/20 flex items-center justify-center space-x-2 active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-sm">add</span>
+<span>New Career Path</span>
+</button>
+<div class="mt-6 pt-6 border-t border-outline-variant/20 space-y-2">
+<a class="flex items-center px-4 py-2 text-on-surface-variant hover:text-primary transition-colors text-xs" href="#">
+<span class="material-symbols-outlined mr-2 text-sm">help</span> Support
+                        </a>
+<a class="flex items-center px-4 py-2 text-on-surface-variant hover:text-primary transition-colors text-xs" href="#">
+<span class="material-symbols-outlined mr-2 text-sm">inventory_2</span> Archive
+                        </a>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Canvas -->
+<main class="lg:ml-64 flex-1 px-8 py-12">
+<!-- Career Architecture Canvas -->
+<section class="mb-16">
+<div class="mb-10">
+<h1 class="text-4xl font-extrabold tracking-tight text-on-surface mb-2">Career Switch Recommendations</h1>
+<p class="text-on-surface-variant max-w-2xl">A curated strategic roadmap visualising your trajectory towards senior technical leadership.</p>
+</div>
+<div class="relative min-h-[600px] flex items-center justify-center bg-surface-container-low rounded-[2rem] overflow-hidden p-12">
+<!-- Background Structural Lines -->
+<div class="absolute inset-0 opacity-5 pointer-events-none" style="background-image: radial-gradient(#24389c 1px, transparent 1px); background-size: 40px 40px;"></div>
+<!-- SVG Connection Lines -->
+<svg class="absolute inset-0 w-full h-full pointer-events-none" viewbox="0 0 1000 600">
+<path d="M500 300 L750 150" fill="none" opacity="0.3" stroke="#24389c" stroke-dasharray="8 8" stroke-width="2"></path>
+<path d="M500 300 L750 450" fill="none" opacity="0.3" stroke="#24389c" stroke-dasharray="8 8" stroke-width="2"></path>
+<path d="M500 300 L250 300" fill="none" opacity="0.6" stroke="#24389c" stroke-width="4"></path>
+</svg>
+<!-- Profile Center Node -->
+<div class="relative z-10 flex flex-col items-center">
+<div class="w-32 h-32 rounded-full border-[6px] border-white shadow-2xl relative overflow-hidden ring-4 ring-primary-fixed">
+<img class="w-full h-full object-cover" data-alt="Close up portrait of a confident female engineer with warm studio lighting and neutral background" src="assets/images/image3.png"/>
+</div>
+<div class="mt-4 bg-white px-6 py-2 rounded-full shadow-sm">
+<span class="font-bold text-on-surface">Ananya Sharma</span>
+</div>
+</div>
+<!-- Path Nodes -->
+<!-- Primary: ML Engineer -->
+<div class="absolute left-16 top-1/2 -translate-y-1/2 w-80">
+<div class="bg-gradient-to-br from-primary to-primary-container p-6 rounded-full text-on-primary shadow-2xl transform hover:scale-105 transition-transform cursor-pointer relative">
+<div class="absolute -top-3 left-6 bg-tertiary-fixed text-on-tertiary-fixed text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-tighter">Primary Path</div>
+<h3 class="text-xl font-extrabold mb-2">ML Engineer</h3>
+<p class="text-sm opacity-90 leading-relaxed font-medium">Leveraging existing expertise in Python and mathematical modeling to architect scalable neural systems.</p>
+<div class="mt-4 flex items-center justify-between text-xs font-bold pt-4 border-t border-white/20">
+<span>85% Skill Match</span>
+<span class="material-symbols-outlined">trending_up</span>
+</div>
+</div>
+</div>
+<!-- Alt 1: Data Scientist -->
+<div class="absolute right-16 top-12 w-80">
+<div class="glass-panel p-6 rounded-full border border-white/40 shadow-xl transform hover:scale-105 transition-transform cursor-pointer">
+<h3 class="text-lg font-bold text-on-surface mb-2">Data Scientist</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">Transitioning analysis skills toward predictive modeling and statistical inference at scale.</p>
+<div class="mt-4 flex items-center justify-between text-xs font-bold text-primary pt-3 border-t border-outline-variant/30">
+<span>High Feasibility</span>
+<span class="material-symbols-outlined text-sm">analytics</span>
+</div>
+</div>
+</div>
+<!-- Alt 2: AI Solutions Architect -->
+<div class="absolute right-16 bottom-12 w-80">
+<div class="glass-panel p-6 rounded-full border border-white/40 shadow-xl transform hover:scale-105 transition-transform cursor-pointer">
+<h3 class="text-lg font-bold text-on-surface mb-2">AI Solutions Architect</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">System-wide technical leadership integrating AI across enterprise cloud infrastructures.</p>
+<div class="mt-4 flex items-center justify-between text-xs font-bold text-secondary pt-3 border-t border-outline-variant/30">
+<span>Visionary Scope</span>
+<span class="material-symbols-outlined text-sm">hub</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Strategic Path Analysis Section -->
+<section class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+<!-- Skill-Validated Projects Showcase -->
+<div>
+<div class="flex items-center justify-between mb-8">
+<h2 class="text-2xl font-extrabold text-on-surface">learning → applied in projects</h2>
+<button class="text-primary font-bold text-sm hover:underline">View Portfolio</button>
+</div>
+<div class="space-y-6">
+<!-- Project Card 1 -->
+<div class="bg-surface-container-lowest p-6 rounded-full shadow-sm hover:shadow-md transition-shadow group">
+<div class="flex gap-6">
+<div class="w-32 h-32 rounded-full overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="Digital representation of complex data neural networks and data flow in shades of blue" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAboBqYSsUHECnOp8aWZ_vsHxGuvEVgtJlGBVew5XEDadn9rMQnGgLEm2ujaTCi9oO_XX9SoLlvpDDuZ4Dx-bK8S0gJOjo7WJ841rKvWC-G8FJ9ZqxBzrnw_Z_mieFbYNG19zv8hwgrlbSW1ItNFAxOxDkXcrL_bMqtmK74eEcXD6-PhsD4BIuN6dtuvpq4XXf1kIiRiLJtWGbZgT9TcjO5zeCid7RI61n06W6ONIejdMib082tZlK1AqIhIw9HuAWgLR5gARnxHQ"/>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-bold text-lg group-hover:text-primary transition-colors">Neural Sentiment Engine</h3>
+<span class="material-symbols-outlined text-outline">arrow_outward</span>
+</div>
+<p class="text-sm text-on-surface-variant mb-4 line-clamp-2">Real-time NLP processing system handling 1M+ tokens per second with 94% accuracy.</p>
+<div class="text-xs text-on-surface-variant">
+<span class="font-bold text-primary">Applied Skills:</span> NLP, Python, PyTorch
+</div>
+<br>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-surface-container rounded-full text-[10px] font-bold text-primary uppercase tracking-tight">NLP</span>
+<span class="px-3 py-1 bg-surface-container rounded-full text-[10px] font-bold text-primary uppercase tracking-tight">Python</span>
+<span class="px-3 py-1 bg-surface-container rounded-full text-[10px] font-bold text-primary uppercase tracking-tight">PyTorch</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Project Card 2 -->
+<div class="bg-surface-container-lowest p-6 rounded-full shadow-sm hover:shadow-md transition-shadow group">
+<div class="flex gap-6">
+<div class="w-32 h-32 rounded-full overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="Macro photography of a computer circuit board with glowing blue light paths" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAaEcocTavJ2D1Nn0zXFeJNgBQH-yho9lQ_ImMfLshtjnsi4dDDpSqgxwcYe_9JRGUesVW7qjML2ov5G4uPz900EnPexv5_EoZfAdyYAE_hr10nrCEorVX-mfCT4d8mCdj-bI_laPSYiYbcI3Dwv0zBc1G19B3JlMdW-GUCu-ci-tEBFpxVpWEmlvcOco_ROAj6ielx79m4Dz5o1hcjbzvYX0H49YuRhXD8lPHD_tZMATrbC5yYdHFC6l2mx5kTiix8Ihu2L4aRdw"/>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-bold text-lg group-hover:text-primary transition-colors">Distributed Feature Store</h3>
+<span class="material-symbols-outlined text-outline">arrow_outward</span>
+</div>
+<p class="text-sm text-on-surface-variant mb-4 line-clamp-2">Architected a scalable backend for feature versioning across multi-cloud deployments.</p>
+<div class="text-xs text-on-surface-variant">
+<span class="font-bold text-primary">Applied Skills:</span> System Design, AWS, MLOps
+</div>
+<br>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-surface-container rounded-full text-[10px] font-bold text-primary uppercase tracking-tight">System Design</span>
+<span class="px-3 py-1 bg-surface-container rounded-full text-[10px] font-bold text-primary uppercase tracking-tight">AWS</span>
+<span class="px-3 py-1 bg-surface-container rounded-full text-[10px] font-bold text-primary uppercase tracking-tight">MLOps</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Growth Timeline -->
+<div>
+<div class="flex items-center justify-between mb-8">
+<h2 class="text-2xl font-extrabold text-on-surface">Growth Timeline</h2>
+<div class="flex items-center text-xs font-bold text-on-surface-variant">
+<span class="w-2 h-2 rounded-full bg-tertiary-container mr-2"></span> Completed
+                        </div>
+</div>
+<div class="relative pl-8 space-y-8 before:content-[''] before:absolute before:left-[11px] before:top-0 before:bottom-0 before:w-px before:bg-outline-variant/30">
+<!-- Timeline Item 1 -->
+<div class="relative">
+<div class="absolute -left-[27px] top-1 w-5 h-5 rounded-full bg-tertiary-container ring-4 ring-white flex items-center justify-center">
+<span class="material-symbols-outlined text-[10px] text-white" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+<div class="bg-surface-container-low p-6 rounded-full">
+<p class="text-xs font-bold text-primary mb-1">FEBRUARY 2026</p>
+<h4 class="font-bold text-on-surface mb-2">Advanced Statistical Inference</h4>
+<p class="text-sm text-on-surface-variant leading-relaxed">University of Stanford via Coursera. Mastered Bayesian techniques for predictive uncertainty, essential for robust ML Engineering.</p>
+<div class="mt-3 flex items-center text-xs font-bold text-tertiary">
+<span class="material-symbols-outlined text-xs mr-1">verified</span>
+                                    Credential Validated
+                                </div>
+</div>
+</div>
+<!-- Timeline Item 2 -->
+<div class="relative">
+<div class="absolute -left-[27px] top-1 w-5 h-5 rounded-full bg-tertiary-container ring-4 ring-white flex items-center justify-center">
+<span class="material-symbols-outlined text-[10px] text-white" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+<div class="bg-surface-container-low p-6 rounded-full">
+<p class="text-xs font-bold text-primary mb-1">MARCH 2026</p>
+<h4 class="font-bold text-on-surface mb-2">Distributed Systems for AI</h4>
+<p class="text-sm text-on-surface-variant leading-relaxed">DeepLearning.AI Specialized Cert. Learned to deploy large-scale models across clusters, bridge the gap to Solutions Architecture.</p>
+<div class="mt-3 flex items-center text-xs font-bold text-tertiary">
+<span class="material-symbols-outlined text-xs mr-1">verified</span>
+                                    Credential Validated
+                                </div>
+</div>
+</div>
+<!-- Timeline Item 3 (Current/Next) -->
+<div class="relative">
+<div class="absolute -left-[27px] top-1 w-5 h-5 rounded-full bg-primary-fixed-dim ring-4 ring-white flex items-center justify-center">
+<div class="w-2 h-2 rounded-full bg-primary animate-pulse"></div>
+</div>
+<div class="bg-white p-6 rounded-full border border-primary-fixed shadow-sm">
+<p class="text-xs font-bold text-primary mb-1 uppercase">In Progress</p>
+<h4 class="font-bold text-on-surface mb-2">ML Systems Design Interview Prep</h4>
+<p class="text-sm text-on-surface-variant leading-relaxed">Intensive focus on architecting end-to-end pipelines from ingestion to production monitoring.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+</div>
+<!-- Mobile Navigation (BottomNavBar rule) -->
+<nav class="md:hidden fixed bottom-0 left-0 right-0 bg-[#faf8ff] flex justify-around py-4 z-50 shadow-[0_-4px_16px_rgba(0,0,0,0.05)]">
+<button class="flex flex-col items-center space-y-1 text-outline">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="text-[10px] font-bold">Dashboard</span>
+</button>
+<button class="flex flex-col items-center space-y-1 text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">explore</span>
+<span class="text-[10px] font-bold">Explorer</span>
+</button>
+<button class="flex flex-col items-center space-y-1 text-outline">
+<span class="material-symbols-outlined">account_tree</span>
+<span class="text-[10px] font-bold">Skills</span>
+</button>
+<button class="flex flex-col items-center space-y-1 text-outline">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-bold">Profile</span>
+</button>
+</nav>
+</body></html>

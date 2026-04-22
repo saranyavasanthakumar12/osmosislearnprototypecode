@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Architect - Skills &amp; Gap Analysis</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-on-surface": "#eef0ff",
+                    "on-secondary-container": "#57657a",
+                    "surface-container": "#eaedff",
+                    "surface-container-lowest": "#ffffff",
+                    "on-error": "#ffffff",
+                    "primary-fixed": "#dee0ff",
+                    "on-surface": "#131b2e",
+                    "tertiary": "#004c45",
+                    "on-secondary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "inverse-surface": "#283044",
+                    "inverse-primary": "#bac3ff",
+                    "on-tertiary-container": "#78e4d6",
+                    "surface-container-highest": "#dae2fd",
+                    "secondary-container": "#d5e3fc",
+                    "surface": "#faf8ff",
+                    "on-primary-fixed-variant": "#293ca0",
+                    "tertiary-fixed": "#89f5e7",
+                    "tertiary-container": "#00665d",
+                    "background": "#faf8ff",
+                    "surface-container-high": "#e2e7ff",
+                    "on-tertiary-fixed-variant": "#005049",
+                    "tertiary-fixed-dim": "#6bd8cb",
+                    "primary": "#24389c",
+                    "on-surface-variant": "#454652",
+                    "primary-fixed-dim": "#bac3ff",
+                    "on-primary-container": "#cacfff",
+                    "primary-container": "#3f51b5",
+                    "surface-tint": "#4355b9",
+                    "outline": "#757684",
+                    "surface-variant": "#dae2fd",
+                    "surface-bright": "#faf8ff",
+                    "on-background": "#131b2e",
+                    "error": "#ba1a1a",
+                    "secondary-fixed": "#d5e3fc",
+                    "on-primary-fixed": "#00105c",
+                    "on-secondary-fixed": "#0d1c2e",
+                    "outline-variant": "#c5c5d4",
+                    "secondary": "#515f74",
+                    "on-primary": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "surface-dim": "#d2d9f4",
+                    "on-tertiary-fixed": "#00201d"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #dae2fd;
+            border-radius: 10px;
+        }
+        .milestone-active .progress-segment {
+            height: 100%;
+            background-color: #24389c;
+        }
+        .milestone-inactive .progress-segment {
+            height: 100%;
+            background-color: #c5c5d4;
+            background-image: repeating-linear-gradient(45deg, transparent, transparent 5px, rgba(255,255,255,0.5) 5px, rgba(255,255,255,0.5) 10px);
+        }
+        .transition-all-500 {
+            transition: all 500ms cubic-bezier(0.4, 0, 0.2, 1);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface">
+<!-- SideNavBar (Shared Component) -->
+<aside class="fixed left-0 top-0 h-full w-72 p-6 flex flex-col space-y-4 bg-surface-container-low dark:bg-[#131b2e] font-['Manrope'] text-sm font-semibold z-50">
+<div class="text-2xl font-black text-[#131b2e] dark:text-white mb-8">OsmosisLearn</div>
+<nav class="flex-1 space-y-2">
+<a class="flex items-center gap-3 px-4 py-3 text-[#454652] dark:text-slate-400 hover:text-[#131b2e] hover:translate-x-1 transition-all duration-200" href="index.html">
+<span class="material-symbols-outlined">grid_view</span>
+<span>Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 bg-[#dae2fd] dark:bg-[#3f51b5]/20 text-[#24389c] dark:text-indigo-300 rounded-xl transition-all duration-200" href="skills.html">
+<span class="material-symbols-outlined">psychology_alt</span>
+<span>Skills Analysis</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-[#454652] dark:text-slate-400 hover:text-[#131b2e] hover:translate-x-1 transition-all duration-200" href="career.html">
+<span class="material-symbols-outlined">rocket_launch</span>
+<span>Career Explorer</span>
+</a>
+</nav>
+<div class="mt-auto pt-6 border-t border-outline-variant/10">
+<div class="flex items-center gap-3 mb-4">
+<a href="index.html"><img alt="Ananya" class="w-10 h-10 rounded-full object-cover" src="assets/images/image3.png"/></a>
+</aside>
+<!-- Main Content Canvas -->
+<main class="ml-72 min-h-screen">
+<!-- TopNavBar (Shared Component) -->
+<header class="flex justify-between items-center w-full px-8 py-4 bg-[#faf8ff] dark:bg-[#0f172a] shadow-[0_32px_64px_rgba(19,27,46,0.06)] sticky top-0 z-40">
+<div class="flex items-center gap-6">
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline">search</span>
+<input class="pl-10 pr-4 py-2 bg-surface-container-low border-none rounded-full w-80 text-sm focus:ring-2 focus:ring-primary/20" placeholder="Search skills, roles, or resources..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 text-primary dark:text-indigo-400 hover:bg-[#dae2fd]/50 transition-colors duration-300 rounded-full">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="p-2 text-primary dark:text-indigo-400 hover:bg-[#dae2fd]/50 transition-colors duration-300 rounded-full">
+<span class="material-symbols-outlined">history_edu</span>
+</button>
+<div class="w-8 h-8 rounded-full overflow-hidden ring-2 ring-primary-container/20">
+<img alt="Ananya's Career Profile" data-alt="close-up headshot of a smiling professional woman with warm ambient lighting" src="assets/images/image3.png"/>
+</div>
+</div>
+</header>
+<!-- Skill Analysis Content -->
+<div class="p-8 max-w-7xl mx-auto space-y-10">
+<!-- Page Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div>
+<h1 class="font-headline text-4xl font-extrabold text-on-surface tracking-tight">Skills &amp; Gap Analysis</h1>
+<p class="text-on-surface-variant mt-2 text-lg">Targeting: <span class="text-primary font-bold">ML Engineer</span> • Current Path: Senior Software Architect</p>
+</div>
+<div class="flex gap-3">
+<div class="bg-surface-container-high px-4 py-2 rounded-xl flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span>
+<span class="text-sm font-semibold">Match Score: 68%</span>
+</div>
+<div class="relative group">
+
+<button onclick="this.nextElementSibling.classList.toggle('hidden')"
+class="bg-surface-container-high px-4 py-2 rounded-xl flex items-center gap-2 hover:bg-error-container/20 transition">
+
+<span class="w-2 h-2 rounded-full bg-error"></span>
+<span class="text-sm font-semibold">4 Critical Gaps</span>
+<span class="material-symbols-outlined text-sm">keyboard_arrow_down</span>
+
+</button>
+
+<!-- DROPDOWN -->
+<div class="hidden absolute right-0 mt-2 w-64 bg-white rounded-xl shadow-xl border p-4 z-50">
+
+<p class="text-xs font-bold mb-3 text-error">Missing Skills</p>
+
+<ul class="space-y-2 text-xs">
+<li>PyTorch Framework</li>
+<li>Transformer Architectures</li>
+<li>Attention Mechanisms</li>
+<li>Linear Algebra</li>
+</ul>
+
+</div>
+
+</div>
+</div>
+</div>
+<!-- Bento Grid Section -->
+<div class="relative grid grid-cols-1 lg:grid-cols-12 gap-8">
+<!-- CONNECTION LINE -->
+<div class="hidden lg:block absolute top-16 left-[50%] w-[2px] h-[520px] bg-error/30 z-0"></div>
+<!-- Milestone Progression Path Card -->
+<div class="lg:col-span-7 bg-surface-container-lowest rounded-xl p-8 shadow-sm relative z-10 flex flex-col h-[640px]">
+<div class="flex justify-between items-start mb-6 shrink-0">
+<div>
+<h2 class="font-headline text-xl font-bold">Milestone Progression Path</h2>
+<p class="text-sm text-on-surface-variant">Track your journey from Architect to ML Engineer</p>
+</div>
+<div class="flex items-center gap-2 text-xs font-bold bg-surface-container-high px-3 py-1.5 rounded-full text-primary">
+<span class="material-symbols-outlined text-sm">trending_up</span>
+<span id="phase-counter">Phase 2 of 5</span>
+</div>
+</div>
+<!-- Scrollable Path Container -->
+<div class="flex-1 overflow-y-auto custom-scrollbar pr-4 -mr-4">
+<div class="relative max-w-lg mx-auto py-4">
+<!-- Baseline Path -->
+<div class="absolute left-[23px] top-6 bottom-12 w-1 bg-outline-variant/20 rounded-full"></div>
+<div class="space-y-12 relative z-10" id="path-list">
+<!-- Milestone 1: Core Programming -->
+<div class="flex gap-6 group milestone-active" id="milestone-1">
+<div class="relative">
+<div class="w-12 h-12 rounded-full bg-primary flex items-center justify-center text-on-primary shadow-lg ring-4 ring-primary/10 cursor-pointer hover:scale-110 transition-all-500" onclick="toggleMilestone('milestone-1')">
+<span class="material-symbols-outlined milestone-icon">check</span>
+</div>
+<div class="absolute left-[23px] top-12 h-12 w-1 progress-segment transition-all duration-500 origin-top"></div>
+</div>
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<h4 class="font-bold text-on-surface">Core Programming</h4>
+<div class="flex items-center gap-2 unmark-area">
+<span class="status-label text-[10px] font-bold text-primary bg-primary/10 px-2 py-0.5 rounded uppercase">CURRENT SKILL</span>
+<button class="unmark-btn text-[10px] font-bold text-outline hover:text-error transition-colors uppercase" onclick="toggleMilestone('milestone-1')">UNMARK</button>
+</div>
+</div>
+<p class="text-xs text-on-surface-variant mt-1">Python, C++, Java at Senior Architect level.</p>
+</div>
+</div>
+<!-- Milestone 2: Systems Design -->
+<div class="flex gap-6 group milestone-active" id="milestone-2">
+<div class="relative">
+<div class="w-12 h-12 rounded-full bg-primary flex items-center justify-center text-on-primary shadow-lg ring-4 ring-primary/10 cursor-pointer hover:scale-110 transition-all-500" onclick="toggleMilestone('milestone-2')">
+<span class="material-symbols-outlined milestone-icon">check</span>
+</div>
+<div class="absolute left-[23px] top-12 h-12 w-1 progress-segment transition-all duration-500 origin-top"></div>
+</div>
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<h4 class="font-bold text-on-surface">Systems Design</h4>
+<div class="flex items-center gap-2 unmark-area">
+<span class="status-label text-[10px] font-bold text-primary bg-primary/10 px-2 py-0.5 rounded uppercase">CURRENT SKILL</span>
+<button class="unmark-btn text-[10px] font-bold text-outline hover:text-error transition-colors uppercase" onclick="toggleMilestone('milestone-2')">UNMARK</button>
+</div>
+</div>
+<p class="text-xs text-on-surface-variant mt-1">Distributed systems and cloud architecture.</p>
+</div>
+</div>
+<!-- Milestone 3: Mathematics for ML -->
+<div class="flex gap-6 group milestone-inactive" id="milestone-3">
+<div class="relative">
+<div class="w-12 h-12 rounded-full bg-white border-4 border-primary flex items-center justify-center text-primary shadow-xl z-20 cursor-pointer hover:bg-primary/5 transition-all-500" onclick="toggleMilestone('milestone-3')">
+<span class="material-symbols-outlined milestone-icon">analytics</span>
+</div>
+<div class="absolute left-[23px] top-12 h-12 w-1 progress-segment transition-all duration-500 origin-top"></div>
+</div>
+<div class="flex-1 p-4 bg-surface-container-high rounded-2xl border border-primary/20 transition-all duration-300 card-body">
+<div class="flex items-center justify-between">
+<h4 class="font-bold text-on-surface">Mathematics for ML</h4>
+<div class="flex items-center gap-2 unmark-area hidden">
+<span class="status-label text-[10px] font-bold text-primary bg-primary/10 px-2 py-0.5 rounded uppercase">CURRENT SKILL</span>
+<button class="unmark-btn text-[10px] font-bold text-outline hover:text-error transition-colors uppercase" onclick="toggleMilestone('milestone-3')">UNMARK</button>
+</div>
+<span class="status-label text-[10px] font-bold text-error bg-error/10 px-2 py-0.5 rounded uppercase tracking-wider label-gap">PRIORITY GAP</span>
+</div>
+<p class="text-xs text-on-surface-variant mt-1">Linear Algebra, Calculus, and Probability.</p>
+<div class="mt-4 flex gap-3 actions">
+<button class="bg-primary text-on-primary text-[10px] font-black px-4 py-2 rounded-full hover:shadow-lg transition-all flex items-center gap-1" onclick="toggleMilestone('milestone-3')">
+<span class="material-symbols-outlined text-[14px]">done_all</span>
+                                                MARK AS KNOWN
+                                            </button>
+<button class="bg-white border border-outline-variant text-[10px] font-bold px-4 py-2 rounded-full hover:bg-surface-variant transition-colors">
+                                                VIEW RESOURCES
+                                            </button>
+</div>
+</div>
+</div>
+<!-- Milestone 4: Deep Learning -->
+<div class="flex gap-6 group milestone-inactive opacity-50" id="milestone-4">
+<div class="relative">
+<div class="w-12 h-12 rounded-full bg-surface-container border-4 border-outline-variant/30 flex items-center justify-center text-outline cursor-not-allowed transition-all-500" onclick="toggleMilestone('milestone-4')">
+<span class="material-symbols-outlined milestone-icon">psychology</span>
+</div>
+<div class="absolute left-[23px] top-12 h-12 w-1 progress-segment transition-all duration-500 origin-top"></div>
+</div>
+<div class="flex-1 p-4 rounded-2xl border border-transparent transition-all duration-300 card-body">
+<div class="flex items-center justify-between">
+<h4 class="font-bold text-on-surface">Deep Learning</h4>
+<div class="flex items-center gap-2 unmark-area hidden">
+<span class="status-label text-[10px] font-bold text-primary bg-primary/10 px-2 py-0.5 rounded uppercase">CURRENT SKILL</span>
+<button class="unmark-btn text-[10px] font-bold text-outline hover:text-error transition-colors uppercase" onclick="toggleMilestone('milestone-4')">UNMARK</button>
+</div>
+<span class="status-label text-[10px] font-bold text-outline-variant bg-surface-container px-2 py-0.5 rounded uppercase label-gap">LOCKED GAP</span>
+</div>
+<p class="text-xs text-on-surface-variant mt-1">Neural networks, CNNs, RNNs, and Transformers.</p>
+<div class="mt-4 hidden gap-3 actions">
+<button class="bg-primary text-on-primary text-[10px] font-black px-4 py-2 rounded-full hover:shadow-lg transition-all flex items-center gap-1" onclick="toggleMilestone('milestone-4')">
+<span class="material-symbols-outlined text-[14px]">done_all</span>
+                                                MARK AS KNOWN
+                                            </button>
+</div>
+</div>
+</div>
+<!-- Milestone 5: Destination (ML Engineer) -->
+<div class="flex gap-6 group milestone-inactive opacity-50" id="milestone-5">
+<div class="relative">
+<div class="w-12 h-12 rounded-full bg-surface-container border-4 border-outline-variant/30 flex items-center justify-center text-outline cursor-not-allowed transition-all-500" onclick="toggleMilestone('milestone-5')">
+<span class="material-symbols-outlined milestone-icon">rocket_launch</span>
+</div>
+</div>
+<div class="flex-1 p-4 rounded-2xl border border-transparent transition-all duration-300 card-body">
+<div class="flex items-center justify-between">
+<h4 class="font-bold text-on-surface">ML Engineer (Phase 5)</h4>
+<div class="flex items-center gap-2 unmark-area hidden">
+<span class="status-label text-[10px] font-bold text-primary bg-primary/10 px-2 py-0.5 rounded uppercase">HIRED</span>
+<button class="unmark-btn text-[10px] font-bold text-outline hover:text-error transition-colors uppercase" onclick="toggleMilestone('milestone-5')">UNMARK</button>
+</div>
+<span class="status-label text-[10px] font-bold text-outline-variant bg-surface-container px-2 py-0.5 rounded uppercase label-gap">DESTINATION</span>
+</div>
+<p class="text-xs text-on-surface-variant mt-1">Deployment, MLOps, and production AI architecture.</p>
+<div class="mt-4 hidden gap-3 actions">
+<button class="bg-primary text-on-primary text-[10px] font-black px-4 py-2 rounded-full hover:shadow-lg transition-all flex items-center gap-1" onclick="toggleMilestone('milestone-5')">
+<span class="material-symbols-outlined text-[14px]">rocket_launch</span>
+                                                MARK AS KNOWN
+                                            </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Skill Gap Finder Card -->
+<div class="lg:col-span-5 bg-surface-container-high rounded-xl p-8 flex flex-col">
+<div class="flex items-center justify-between mb-6">
+<h3 class="font-headline text-xl font-bold">Let’s Close the Gap</h3>
+<span class="bg-error-container text-error text-xs px-3 py-1 rounded-full font-bold">Action Required</span>
+</div>
+<h2 class="font-headline text-xl font-bold">Recommended Learning Focus</h2>
+<br>
+<div class="space-y-4 flex-1">
+<!-- Gap Item 1 -->
+<div class="bg-surface-container-lowest rounded-xl p-4 flex items-start gap-4 hover:translate-x-1 transition-transform cursor-pointer">
+<div class="w-10 h-10 rounded-lg bg-error-container/30 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-error">school</span>
+</div>
+<div class="flex-1">
+<h4 class="font-bold text-sm">Deep Learning Frameworks</h4>
+<p class="text-xs text-on-surface-variant mt-1">Requirement: PyTorch Mastery</p>
+<div class="mt-3 flex items-center gap-2">
+<span class="text-[10px] font-bold px-2 py-0.5 bg-primary/10 text-primary rounded">COURSE</span>
+<span class="text-[10px] font-medium text-on-surface-variant italic">DeepLearning.ai Pytorch Specialization</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline text-lg">chevron_right</span>
+</div>
+<!-- Gap Item 2 -->
+<div class="bg-surface-container-lowest rounded-xl p-4 flex items-start gap-4 hover:translate-x-1 transition-transform cursor-pointer">
+<div class="w-10 h-10 rounded-lg bg-tertiary-fixed/30 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-tertiary">science</span>
+</div>
+<div class="flex-1">
+<h4 class="font-bold text-sm">Transformer Architectures</h4>
+<p class="text-xs text-on-surface-variant mt-1">Requirement: Implementation Experience</p>
+<div class="mt-3 flex items-center gap-2">
+<span class="text-[10px] font-bold px-2 py-0.5 bg-tertiary-container text-on-tertiary-container rounded">PROJECT</span>
+<span class="text-[10px] font-medium text-on-surface-variant italic">Implement BERT from Scratch</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline text-lg">chevron_right</span>
+</div>
+<!-- Gap Item 3 -->
+<div class="bg-surface-container-lowest rounded-xl p-4 flex items-start gap-4 hover:translate-x-1 transition-transform cursor-pointer">
+<div class="w-10 h-10 rounded-lg bg-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary">menu_book</span>
+</div>
+<div class="flex-1">
+<h4 class="font-bold text-sm">Attention Mechanisms</h4>
+<p class="text-xs text-on-surface-variant mt-1">Requirement: Theoretical Foundation</p>
+<div class="mt-3 flex items-center gap-2">
+<span class="text-[10px] font-bold px-2 py-0.5 bg-secondary text-white rounded">ARTICLE</span>
+<span class="text-[10px] font-medium text-on-surface-variant italic">Read 'Attention is All You Need'</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline text-lg">chevron_right</span>
+</div>
+</div>
+<button class="mt-6 w-full py-4 border-2 border-primary/20 border-dashed rounded-xl text-primary font-bold text-sm hover:bg-primary/5 transition-colors">
+                        Discover 12 more resources
+                    </button>
+</div>
+</div>
+<!-- Achievement Card & Next Learning -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+<div class="bg-gradient-to-br from-primary to-primary-container p-1 rounded-xl">
+<div class="bg-surface-container-lowest rounded-[0.65rem] p-8 h-full">
+<h3 class="font-headline text-xl font-extrabold mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">stars</span>
+                            Mastered skills
+                        </h3>
+<div class="space-y-6">
+<div class="relative pl-8">
+<div class="absolute left-0 top-0 bottom-0 w-[2px] bg-primary/10"></div>
+<div class="absolute left-[-4px] top-1 w-[10px] h-[10px] rounded-full bg-primary"></div>
+<h4 class="font-bold text-sm">Python Architecture</h4>
+<p class="text-xs text-on-surface-variant">Level: Expert (92nd percentile)</p>
+<div class="mt-2 flex flex-wrap gap-2">
+<span class="bg-surface-container px-2 py-1 rounded text-[10px] font-bold">FastAPI</span>
+<span class="bg-surface-container px-2 py-1 rounded text-[10px] font-bold">Multiprocessing</span>
+<span class="bg-surface-container px-2 py-1 rounded text-[10px] font-bold">Pydantic</span>
+</div>
+</div>
+<div class="relative pl-8">
+<div class="absolute left-0 top-0 bottom-0 w-[2px] bg-primary/10"></div>
+<div class="absolute left-[-4px] top-1 w-[10px] h-[10px] rounded-full bg-primary"></div>
+<h4 class="font-bold text-sm">Large Scale SQL Optimization</h4>
+<p class="text-xs text-on-surface-variant">Level: Advanced (85th percentile)</p>
+</div>
+</div>
+</div>
+</div>
+<div class="space-y-6">
+<div class="glass-card rounded-xl p-8 border border-white/50 shadow-xl shadow-primary/5">
+<div class="flex items-center justify-between mb-6">
+<h3 class="font-headline text-xl font-extrabold">Next Learning Phase</h3>
+<div class="text-xs font-bold text-primary px-3 py-1 bg-primary/10 rounded-full" id="next-phase-badge">Phase 3 of 5</div>
+</div>
+<div class="space-y-8 relative">
+<div class="absolute left-[19px] top-0 bottom-0 w-[2px] bg-outline-variant/20"></div>
+<div class="flex gap-6 relative z-10">
+<div class="w-10 h-10 rounded-full bg-tertiary-container flex items-center justify-center text-on-tertiary-container shadow-md">
+<span class="material-symbols-outlined text-xl">check_circle</span>
+</div>
+<div>
+<span class="text-[10px] font-bold text-tertiary uppercase tracking-wider">Completed</span>
+<h4 class="font-bold">Linear Algebra for ML</h4>
+<p class="text-xs text-on-surface-variant mt-1">Foundation for vector operations</p>
+</div>
+</div>
+<div class="flex gap-6 relative z-10">
+<div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container shadow-lg animate-pulse">
+<span class="material-symbols-outlined text-xl">play_circle</span>
+</div>
+<div>
+<span class="text-[10px] font-bold text-primary uppercase tracking-wider">Active Path</span>
+<h4 class="font-bold">PyTorch Lightning Framework</h4>
+<p class="text-xs text-on-surface-variant mt-1">Scaling models with ease</p>
+<div class="mt-3 w-48 h-1.5 bg-surface-container rounded-full overflow-hidden">
+<div class="w-1/3 h-full bg-primary"></div>
+</div>
+</div>
+</div>
+<div class="flex gap-6 relative z-10 opacity-50">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-outline shadow-sm">
+<span class="material-symbols-outlined text-xl">lock</span>
+</div>
+<div>
+<span class="text-[10px] font-bold text-outline uppercase tracking-wider">Upcoming</span>
+<h4 class="font-bold">Natural Language Processing</h4>
+<p class="text-xs text-on-surface-variant mt-1">Introduction to sequence models</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Recommendation Hero -->
+<div class="bg-on-surface rounded-3xl p-10 overflow-hidden relative min-h-[300px] flex items-center">
+<div class="absolute right-0 top-0 bottom-0 w-1/2 opacity-20 pointer-events-none" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDK9KXMZ2T0WkjE6BWJCjnrKdfgBrps7Z86PxRbtbnmaMsIqBy3IK1CYCK76XeVAJnfMJnV9l4uGsIHjKTIiLC7AHnYct5nIGnrs9YewnoSdmxW1xuELRYPgUXRWCzqVvlIHrJW2Xfap9VI11dPc01mt6jEKMFUuI3q9hkDkdojPqYXL6_EHQTaI9um2jznRCv3tGLr2my-R4GHbEPJ05UkSY1b2JsmbrhuB3SAH-cqUtqWQGwplNQZDBlFCYfhnDae_P9jwybsDg'); background-size: cover; background-position: center;"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-on-surface via-on-surface to-transparent"></div>
+<div class="relative z-10 max-w-xl">
+<span class="text-primary-fixed-dim text-sm font-bold uppercase tracking-[0.2em] mb-4 block">Personalized Recommendation</span>
+<h2 class="text-white font-headline text-3xl font-extrabold mb-6 leading-tight">Focus your next 10 hours on <span class="text-primary-fixed">Backpropagation Mechanics</span>.</h2>
+<p class="text-on-primary-container/70 mb-8 text-lg">Your current architecture background will help you master this 40% faster than average peers. This unlocks the entire 'Neural Foundations' module.</p>
+<div class="flex gap-4">
+<button class="bg-primary-fixed text-on-primary-fixed px-8 py-3 rounded-full font-bold flex items-center gap-2 hover:bg-white transition-colors">
+                            Start Module
+                            <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+<button class="bg-white/10 text-white px-8 py-3 rounded-full font-bold backdrop-blur-md hover:bg-white/20 transition-colors">
+                            Save for Later
+                        </button>
+</div>
+</div>
+</div>
+</div>
+<footer class="h-20"></footer>
+</main>
+<!-- FAB -->
+<button class="fixed bottom-8 right-8 w-16 h-16 bg-gradient-to-br from-primary to-primary-container text-on-primary rounded-full shadow-2xl flex items-center justify-center hover:scale-105 transition-transform z-50">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">psychology</span>
+</button>
+<script>
+        const milestones = [
+            { id: 'milestone-1', title: 'Core Programming', completed: true, icon: 'check' },
+            { id: 'milestone-2', title: 'Systems Design', completed: true, icon: 'check' },
+            { id: 'milestone-3', title: 'Mathematics for ML', completed: false, icon: 'analytics' },
+            { id: 'milestone-4', title: 'Deep Learning', completed: false, icon: 'psychology' },
+            { id: 'milestone-5', title: 'ML Engineer', completed: false, icon: 'rocket_launch' }
+        ];
+
+        function updateUI() {
+            let activeCount = 0;
+            milestones.forEach((m, idx) => {
+                const el = document.getElementById(m.id);
+                if (!el) return;
+                
+                const circle = el.querySelector('.w-12');
+                const icon = el.querySelector('.milestone-icon');
+                const unmarkArea = el.querySelector('.unmark-area');
+                const labelGap = el.querySelector('.label-gap');
+                const actions = el.querySelector('.actions');
+                const cardBody = el.querySelector('.card-body');
+                
+                const isUnlocked = idx === 0 || milestones[idx - 1].completed;
+
+                if (m.completed) {
+                    activeCount++;
+                    el.classList.add('milestone-active');
+                    el.classList.remove('milestone-inactive', 'opacity-50');
+                    circle.className = "w-12 h-12 rounded-full bg-primary flex items-center justify-center text-on-primary shadow-lg ring-4 ring-primary/10 cursor-pointer hover:scale-110 transition-all-500";
+                    icon.innerText = 'check';
+                    if (unmarkArea) unmarkArea.classList.remove('hidden');
+                    if (labelGap) labelGap.classList.add('hidden');
+                    if (actions) actions.classList.add('hidden');
+                    if (cardBody) cardBody.className = "flex-1 transition-all duration-300 card-body";
+                } else {
+                    el.classList.remove('milestone-active');
+                    el.classList.add('milestone-inactive');
+                    
+                    if (isUnlocked) {
+                        el.classList.remove('opacity-50');
+                        circle.className = "w-12 h-12 rounded-full bg-white border-4 border-primary flex items-center justify-center text-primary shadow-xl z-20 cursor-pointer hover:bg-primary/5 transition-all-500";
+                        icon.innerText = m.icon;
+                        if (unmarkArea) unmarkArea.classList.add('hidden');
+                        if (labelGap) {
+                            labelGap.classList.remove('hidden');
+                            labelGap.className = "status-label text-[10px] font-bold text-error bg-error/10 px-2 py-0.5 rounded uppercase tracking-wider label-gap";
+                            labelGap.innerText = (idx === 4) ? 'DESTINATION' : 'PRIORITY GAP';
+                        }
+                        if (actions) actions.classList.remove('hidden');
+                        if (cardBody) cardBody.className = "flex-1 p-4 bg-surface-container-high rounded-2xl border border-primary/20 transition-all duration-300 card-body";
+                    } else {
+                        el.classList.add('opacity-50');
+                        circle.className = "w-12 h-12 rounded-full bg-surface-container border-4 border-outline-variant/30 flex items-center justify-center text-outline cursor-not-allowed transition-all-500";
+                        icon.innerText = m.icon;
+                        if (unmarkArea) unmarkArea.classList.add('hidden');
+                        if (labelGap) {
+                            labelGap.classList.remove('hidden');
+                            labelGap.className = "status-label text-[10px] font-bold text-outline-variant bg-surface-container px-2 py-0.5 rounded uppercase label-gap";
+                            labelGap.innerText = (idx === 4) ? 'DESTINATION' : 'LOCKED GAP';
+                        }
+                        if (actions) actions.classList.add('hidden');
+                        if (cardBody) cardBody.className = "flex-1 p-4 rounded-2xl border border-transparent transition-all duration-300 card-body";
+                    }
+                }
+            });
+
+            const currentPhase = activeCount + 1 > 5 ? 5 : activeCount + 1;
+            document.getElementById('phase-counter').innerText = `Phase ${activeCount} of 5`;
+            document.getElementById('next-phase-badge').innerText = `Phase ${currentPhase} of 5`;
+        }
+
+        function toggleMilestone(id) {
+            const index = milestones.findIndex(m => m.id === id);
+            if (index === -1) return;
+            
+            if (!milestones[index].completed) {
+                const isUnlocked = index === 0 || milestones[index - 1].completed;
+                if (!isUnlocked) return;
+                milestones[index].completed = true;
+            } else {
+                // When unmarking, check if any dependent (next) milestone is completed
+                const nextCompleted = index < milestones.length - 1 && milestones[index + 1].completed;
+                if (nextCompleted) {
+                    // Logic choice: either prevent unmarking or unmark all subsequent
+                    // Let's prevent it to ensure logical path order
+                    return; 
+                }
+                milestones[index].completed = false;
+            }
+            updateUI();
+        }
+
+        // Initialize UI
+        updateUI();
+    </script>
+</body></html>

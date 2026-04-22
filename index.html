@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-on-surface": "#eef0ff",
+                    "on-secondary-container": "#57657a",
+                    "surface-container": "#eaedff",
+                    "surface-container-lowest": "#ffffff",
+                    "on-error": "#ffffff",
+                    "primary-fixed": "#dee0ff",
+                    "on-surface": "#131b2e",
+                    "tertiary": "#004c45",
+                    "on-secondary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "inverse-surface": "#283044",
+                    "inverse-primary": "#bac3ff",
+                    "on-tertiary-container": "#78e4d6",
+                    "surface-container-highest": "#dae2fd",
+                    "secondary-container": "#d5e3fc",
+                    "surface": "#faf8ff",
+                    "on-primary-fixed-variant": "#293ca0",
+                    "tertiary-fixed": "#89f5e7",
+                    "tertiary-container": "#00665d",
+                    "background": "#faf8ff",
+                    "surface-container-high": "#e2e7ff",
+                    "on-tertiary-fixed-variant": "#005049",
+                    "surface-container-low": "#f2f3ff",
+                    "secondary-fixed-dim": "#b9c7df",
+                    "on-secondary-fixed-variant": "#3a485b",
+                    "tertiary-fixed-dim": "#6bd8cb",
+                    "primary": "#24389c",
+                    "on-surface-variant": "#454652",
+                    "primary-fixed-dim": "#bac3ff",
+                    "on-primary-container": "#cacfff",
+                    "primary-container": "#3f51b5",
+                    "surface-tint": "#4355b9",
+                    "outline": "#757684",
+                    "surface-variant": "#dae2fd",
+                    "surface-bright": "#faf8ff",
+                    "on-background": "#131b2e",
+                    "error": "#ba1a1a",
+                    "secondary-fixed": "#d5e3fc",
+                    "on-primary-fixed": "#00105c",
+                    "on-secondary-fixed": "#0d1c2e",
+                    "outline-variant": "#c5c5d4",
+                    "secondary": "#515f74",
+                    "on-primary": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "surface-dim": "#d2d9f4",
+                    "on-tertiary-fixed": "#00201d"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface">
+<aside class="fixed left-0 top-0 h-full p-6 space-y-4 bg-[#f2f3ff] dark:bg-[#131b2e] h-screen w-72 flex flex-col font-['Manrope'] text-sm font-semibold z-50">
+<div class="text-2xl font-black text-[#131b2e] dark:text-white mb-8">OsmosisLearn</div>
+<nav class="flex-1 space-y-2">
+<a class="flex items-center gap-3 px-4 py-3 bg-[#dae2fd] dark:bg-[#3f51b5]/20 text-[#24389c] dark:text-indigo-300 rounded-xl hover:translate-x-1 transition-all duration-200" href="index.html">
+<span class="material-symbols-outlined" data-icon="grid_view">grid_view</span>
+<span>Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-[#454652] dark:text-slate-400 hover:text-[#131b2e] hover:translate-x-1 transition-all duration-200" href="skills.html">
+<span class="material-symbols-outlined" data-icon="psychology_alt">psychology_alt</span>
+<span>Skills Analysis</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-[#454652] dark:text-slate-400 hover:text-[#131b2e] hover:translate-x-1 transition-all duration-200" href="career.html">
+<span class="material-symbols-outlined" data-icon="rocket_launch">rocket_launch</span>
+<span>Career Explorer</span>
+</a>
+</nav>
+<div class="mt-auto pt-6 space-y-4">
+<div class="bg-surface-container-lowest p-4 rounded-xl shadow-sm">
+<div class="flex items-center gap-3 mb-3">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-primary-container">
+<img alt="Ananya" data-alt="professional portrait of a confident woman in creative workspace with soft natural lighting and neutral background" src="assets/images/image3.png"/>
+</div>
+<div>
+<p class="font-bold text-on-surface">Ananya</p>
+<p class="text-xs text-on-surface-variant">Senior Architect Path</p>
+</div>
+</div>
+<a href="skills.html"><button class="w-full py-2 bg-primary text-on-primary rounded-full text-xs font-bold hover:opacity-90 transition-opacity">
+                    View Milestones
+                </button></a>
+</div>
+</div>
+</aside>
+<main class="ml-72 min-h-screen">
+<header class="sticky top-0 z-40 bg-[#faf8ff] dark:bg-[#0f172a] shadow-[0_32px_64px_rgba(19,27,46,0.06)] flex justify-between items-center w-full px-8 py-4">
+<div class="flex items-center gap-4">
+<div class="bg-surface-container-low rounded-full px-4 py-2 flex items-center gap-2">
+<span class="material-symbols-outlined text-outline" data-icon="search">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm w-64 text-on-surface placeholder:text-outline" placeholder="Search resources..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 rounded-full text-[#24389c] hover:bg-[#dae2fd]/50 transition-colors duration-300">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button class="p-2 rounded-full text-[#24389c] hover:bg-[#dae2fd]/50 transition-colors duration-300">
+<span class="material-symbols-outlined" data-icon="history_edu">history_edu</span>
+</button>
+<div class="w-8 h-8 rounded-full overflow-hidden ring-2 ring-primary-container/20">
+<img alt="Ananya's Career Profile" data-alt="close-up headshot of a smiling professional woman with warm ambient lighting" src="assets/images/image3.png"/>
+</div>
+</div>
+</header>
+<div class="p-8 max-w-7xl mx-auto space-y-12">
+<section class="relative rounded-[2rem] overflow-hidden min-h-[400px] flex items-center p-12 bg-surface-container-high">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-30 mix-blend-overlay" data-alt="ultra-modern minimalist architectural interior with clean lines, large glass windows, and soft geometric shadows" src="assets/images/image1.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-r from-surface to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-2xl">
+<span class="inline-block py-2 px-5 rounded-full bg-gradient-to-r from-primary to-primary-container text-white text-sm font-bold mb-4 tracking-wide shadow-lg">
+  👋 Welcome back, <span class="text-yellow-300">Ananya</span>
+</span>
+<h1 class="font-headline text-5xl font-extrabold text-on-surface tracking-tight mb-6 leading-tight">
+                        consistency beats talent—show up, learn, <span class="text-primary italic">Repeat</span>.
+                    </h1>
+<p class="text-on-surface-variant text-lg font-medium border-l-4 border-primary pl-6 py-2">
+                        Build the foundation of your future with architectural precision and creative courage.
+                    </p>
+</div>
+</section>
+<section class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<a class="group relative h-[320px] rounded-[1.5rem] overflow-hidden bg-primary p-8 flex flex-col justify-end transition-all duration-500 hover:-translate-y-2" href="skills.html">
+<div class="absolute inset-0 z-0 transition-transform duration-700 group-hover:scale-110">
+<img class="w-full h-full object-cover opacity-60" data-alt="macro shot of complex circuit board with glowing teal and blue light trails representing digital brain architecture" src="assets/images/image2.png"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary via-primary/40 to-transparent"></div>
+</div>
+<div class="relative z-10">
+<div class="w-14 h-14 rounded-2xl bg-surface-container-lowest/20 backdrop-blur-md flex items-center justify-center mb-6 text-on-primary">
+<span class="material-symbols-outlined text-3xl" data-icon="psychology_alt">psychology_alt</span>
+</div>
+<h3 class="font-headline text-3xl font-bold text-on-primary mb-2">Skills Analysis</h3>
+<p class="text-primary-fixed/80 text-sm max-w-xs">Deconstruct your capabilities and identify the structural gaps in your professional growth.</p>
+<div class="mt-6 flex items-center gap-2 text-on-primary font-bold text-sm">
+<span>Deep Dive</span>
+<span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+</a>
+<a class="group relative h-[320px] rounded-[1.5rem] overflow-hidden bg-tertiary-container p-8 flex flex-col justify-end transition-all duration-500 hover:-translate-y-2" href="career.html">
+<div class="absolute inset-0 z-0 transition-transform duration-700 group-hover:scale-110">
+<img class="w-full h-full object-cover opacity-60" data-alt="abstract view of Earth from space with digital networking nodes and connections illuminating the continents" src="assets/images/image4.png"/>
+<div class="absolute inset-0 bg-gradient-to-t from-tertiary-container via-tertiary-container/40 to-transparent"></div>
+</div>
+<div class="relative z-10">
+<div class="w-14 h-14 rounded-2xl bg-surface-container-lowest/20 backdrop-blur-md flex items-center justify-center mb-6 text-on-tertiary">
+<span class="material-symbols-outlined text-3xl" data-icon="rocket_launch">rocket_launch</span>
+</div>
+<h3 class="font-headline text-3xl font-bold text-on-tertiary mb-2">Career Explorer</h3>
+<p class="text-tertiary-fixed/80 text-sm max-w-xs">Navigate through potential career trajectories and discover the blueprints of industry leaders.</p>
+<div class="mt-6 flex items-center gap-2 text-on-tertiary font-bold text-sm">
+<span>Chart Course</span>
+<span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+</a>
+</section>
+<section class="bg-surface-container-low rounded-[2rem] p-10">
+<div class="flex flex-col md:flex-row gap-12 items-start">
+<div class="flex-1 space-y-6">
+<div>
+<h2 class="font-headline text-3xl font-extrabold text-on-surface mb-2">Connect with Coach</h2>
+<p class="text-on-surface-variant">Your career is a complex build. Get expert advice on your structural strategy.</p>
+</div>
+<div class="space-y-4">
+<div class="flex items-start gap-4 p-4 bg-surface-container-lowest rounded-2xl">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-secondary-container" data-icon="support_agent">support_agent</span>
+</div>
+<div>
+<p class="text-sm font-bold text-on-surface">Coach Julian</p>
+<p class="text-sm text-on-surface-variant">"Ananya, your latest portfolio update shows great progress in system design. Let's discuss your next milestone."</p>
+<span class="text-[10px] text-outline mt-2 block">2 hours ago</span>
+</div>
+</div>
+</div>
+<div class="hidden mb-4 p-4 bg-tertiary-fixed text-on-tertiary-fixed-variant rounded-2xl flex items-center gap-3 transition-all duration-300 transform scale-95 opacity-0" id="success-message">
+<span class="material-symbols-outlined shrink-0">check_circle</span>
+<p class="text-sm font-medium">Your comment has sent successfully soon our coach will connect with you ananya thankyou</p>
+</div><div class="relative">
+<textarea class="w-full bg-surface-container-lowest border-none rounded-2xl p-4 text-on-surface placeholder:text-outline focus:ring-2 focus:ring-primary-container/20 resize-none" placeholder="Leave a comment or request a session..." rows="3"></textarea>
+<div class="absolute bottom-3 right-3">
+<button class="p-2 bg-primary text-on-primary rounded-xl flex items-center justify-center hover:opacity-90 transition-all active:scale-95" onclick="event.preventDefault(); const msg = document.getElementById('success-message'); const area = document.querySelector('textarea'); if(area.value.trim() === '') return; area.value = ''; msg.classList.remove('hidden'); setTimeout(() =&gt; { msg.classList.remove('scale-95', 'opacity-0'); msg.classList.add('scale-100', 'opacity-100'); }, 10); setTimeout(() =&gt; { msg.classList.remove('scale-100', 'opacity-100'); msg.classList.add('scale-95', 'opacity-0'); setTimeout(() =&gt; msg.classList.add('hidden'), 300); }, 2000);">
+<span class="material-symbols-outlined" data-icon="send">send</span>
+</button>
+</div>
+</div>
+</div>
+<div class="w-full md:w-80 space-y-6">
+<div class="bg-gradient-to-br from-primary to-primary-container rounded-[1.5rem] p-6 text-on-primary shadow-xl">
+<p class="text-xs font-bold opacity-80 mb-4 uppercase tracking-widest">Next Mentorship Session</p>
+<h4 class="font-headline text-xl font-bold mb-6">Structural Integrity in Digital Systems</h4>
+<div class="flex items-center gap-3 mb-6">
+<div class="w-10 h-10 rounded-full border-2 border-on-primary/30 overflow-hidden">
+<img alt="Mentor" data-alt="portrait of a professional male mentor with glasses and a friendly expression, soft office background" src="assets/images/julian.png"/>
+</div>
+<div>
+<p class="text-sm font-bold">Julian V.</p>
+<p class="text-xs opacity-80">Principal Architect</p>
+</div>
+</div>
+<button class="w-full py-3 bg-surface-container-lowest text-primary rounded-full text-sm font-extrabold hover:bg-white transition-colors" onclick="openBooking()">
+                                Schedule Session
+                            </button>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+<div class="fixed bottom-8 right-8 z-50">
+<button class="w-16 h-16 bg-primary text-on-primary rounded-full shadow-2xl flex items-center justify-center group hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl" data-icon="add">add</span>
+<div class="absolute right-full mr-4 bg-on-surface text-surface py-2 px-4 rounded-xl text-xs font-bold whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none shadow-lg">
+                New Action Item
+            </div>
+</button>
+</div>
+<div class="fixed inset-0 z-[100] hidden items-center justify-center p-4 bg-on-surface/40 backdrop-blur-sm" id="booking-modal">
+<div class="bg-surface-container-lowest rounded-[2rem] p-8 w-full max-w-md shadow-2xl relative">
+<button class="absolute top-6 right-6 text-outline hover:text-on-surface" onclick="document.getElementById('booking-modal').classList.add('hidden')">
+<span class="material-symbols-outlined">close</span>
+</button>
+<h3 class="font-headline text-2xl font-bold text-on-surface mb-6">Schedule Session</h3>
+<div class="space-y-4 mb-8">
+<div>
+<label class="block text-xs font-bold text-outline uppercase tracking-wider mb-2">Select Date</label>
+<input class="w-full bg-surface-container-low border-none rounded-xl p-3 text-on-surface focus:ring-2 focus:ring-primary/20" id="booking-date" type="date"/>
+</div>
+<div>
+<label class="block text-xs font-bold text-outline uppercase tracking-wider mb-2">Available Slots (9 AM - 6 PM)</label>
+<div class="grid grid-cols-3 gap-2">
+<button class="time-slot py-2 px-1 text-xs border border-outline-variant rounded-lg hover:border-primary hover:bg-primary/5 transition-colors">09:00 AM</button>
+<button class="time-slot py-2 px-1 text-xs border border-outline-variant rounded-lg hover:border-primary hover:bg-primary/5 transition-colors">10:30 AM</button>
+<button class="time-slot py-2 px-1 text-xs border border-outline-variant rounded-lg hover:border-primary hover:bg-primary/5 transition-colors">01:00 PM</button>
+<button class="time-slot py-2 px-1 text-xs border border-outline-variant rounded-lg hover:border-primary hover:bg-primary/5 transition-colors">02:30 PM</button>
+<button class="time-slot py-2 px-1 text-xs border border-outline-variant rounded-lg hover:border-primary hover:bg-primary/5 transition-colors">04:00 PM</button>
+<button class="time-slot py-2 px-1 text-xs border border-outline-variant rounded-lg hover:border-primary hover:bg-primary/5 transition-colors">05:30 PM</button>
+</div>
+</div>
+</div>
+<button class="w-full py-4 bg-primary text-on-primary rounded-full font-bold hover:opacity-90 transition-opacity" id="confirm-booking">
+      Book Session
+    </button>
+</div>
+</div>
+<div class="fixed top-8 left-1/2 -translate-x-1/2 z-[110] hidden" id="booking-toast">
+<div class="bg-tertiary text-on-tertiary px-6 py-3 rounded-full shadow-lg flex items-center gap-3 animate-bounce">
+<span class="material-symbols-outlined">check_circle</span>
+<span class="font-bold text-sm">Session scheduled successfully</span>
+</div>
+</div>
+<script>
+  const modal = document.getElementById('booking-modal');
+  const toast = document.getElementById('booking-toast');
+  const confirmBtn = document.getElementById('confirm-booking');
+  const timeSlots = document.querySelectorAll('.time-slot');
+  
+  const dateInput = document.getElementById('booking-date');
+
+  const today = new Date();
+  today.setDate(today.getDate() + 1);
+
+  const minDate = today.toISOString().split('T')[0];
+  dateInput.setAttribute('min', minDate);
+
+  function openBooking() {
+    modal.classList.remove('hidden');
+    modal.classList.add('flex');
+  }
+
+  timeSlots.forEach(slot => {
+    slot.onclick = () => {
+      timeSlots.forEach(s => s.classList.replace('bg-primary', 'bg-transparent'));
+      timeSlots.forEach(s => s.classList.replace('text-on-primary', 'text-on-surface'));
+      slot.classList.add('bg-primary', 'text-on-primary');
+    };
+  });
+
+  confirmBtn.onclick = () => {
+    modal.classList.add('hidden');
+    modal.classList.remove('flex');
+    toast.classList.remove('hidden');
+    setTimeout(() => {
+      toast.classList.add('hidden');
+    }, 4000);
+  };
+</script></body></html>
